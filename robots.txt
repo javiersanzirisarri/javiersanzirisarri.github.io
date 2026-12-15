@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://javiersanzirisarri.github.io/sitemap.xml
